@@ -11,7 +11,7 @@ function PizzaCard({ item, currency }) {
 
   return (
     <li
-      className={`pizza-card${hovered ? " is-hovered" : ""}`}
+      className={`s-card${hovered ? " is-hovered" : ""}`}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
@@ -43,7 +43,7 @@ export default function App() {
     <div className="page">
       <header className="hero">
         <div className="hero-inner">
-          <p className="eyebrow">CT · Redion Cara</p>
+          <p className="eyebrow">CT ·</p>
           <h1>{restaurant.name}</h1>
           <p className="tagline">{restaurant.tagline}</p>
           <p className="meta">
@@ -79,10 +79,10 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p>This is a demo project by Redion Cara for the course.</p>
+        <p>This is a demo project for the course.</p>
         <p className="footer-sub">
           Menu data sourced from Wolt · Prices in ALL (Albanian Lek) and subject
-          to change · Not affiliated with Pizzarte or Wolt.
+          to change.
         </p>
       </footer>
     </div>

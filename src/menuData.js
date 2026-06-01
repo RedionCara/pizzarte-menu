@@ -1,10 +1,7 @@
-// Menu data for Pizzarte Pazari i Ri, Tirana
-// Source: Wolt (https://wolt.com/en/alb/tirana/restaurant/pizzarte)
-// Prices in ALL (Albanian Lek). Ingredient descriptions are the original
-// Albanian with an English translation provided for convenience.
+
 
 export const restaurant = {
-  name: "Pizzarte Pazari i Ri",
+  name: "Pizza returant",
   tagline: "Happiness is a warm pizza box!",
   address: "Rruga Luigj Gurakuqi, 1001 Tirana",
   phone: "+355 69 682 6287",
